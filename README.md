@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/A156413/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 [![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/A156413/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-Someone poured their heart into three paragraphs and got back a single "k". This entry is the funniest one-line excuse for that reply: the sender read every word twice and drafted the perfect response in their head, then their brain blue-screened and "k" was the only word that survived the reboot. The entry is a single deterministic line, written to a file by a small pure-Python script with no dependencies.
+Three paragraphs of heartfelt effort, answered with one lonely letter: "k". The excuse offered here is that the reader actually did the work — every paragraph, twice over, the ideal reply fully composed in their head — right before their brain blue-screened, leaving "k" as the only word to make it through the reboot. It ships as one fixed line, produced by a tiny dependency-free Python script that writes it to a file.
 
 ## Run it
 
